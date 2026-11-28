@@ -15,11 +15,11 @@
             "id": 34526884,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T14:10:48Z",
+            "last_commit": "2026-11-28T17:12:01Z",
             "open_issues": 1157,
             "owner": "ant-design",
             "repo": "ant-design",
-            "stars": 100403,
+            "stars": 100412,
             "topics": [
               "ant-design",
               "antd",
@@ -1379,7 +1379,7 @@
             "open_issues": 196,
             "owner": "less",
             "repo": "less.js",
-            "stars": 17001,
+            "stars": 17000,
             "topics": [
               "css",
               "language",
@@ -1393,7 +1393,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T21:06:47.853Z",
+    "last_updated": "2026-11-28T19:55:14.123Z",
     "original_repository_info": {
       "archived": false,
       "description": ":sunglasses: A curated list of awesome {Less}",
