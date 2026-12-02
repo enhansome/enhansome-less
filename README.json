@@ -15,11 +15,11 @@
             "id": 34526884,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T01:42:11Z",
-            "open_issues": 1157,
+            "last_commit": "2026-12-02T02:26:23Z",
+            "open_issues": 1166,
             "owner": "ant-design",
             "repo": "ant-design",
-            "stars": 100443,
+            "stars": 100454,
             "topics": [
               "ant-design",
               "antd",
@@ -161,7 +161,7 @@
                 "open_issues": 3,
                 "owner": "zirafa",
                 "repo": "bootstrap-grid-only",
-                "stars": 444,
+                "stars": 443,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:14:05.376Z"
@@ -911,8 +911,8 @@
                 "id": 3291035,
                 "language": "Less",
                 "license": "MIT",
-                "last_commit": "2026-07-30T12:22:21Z",
-                "open_issues": 38,
+                "last_commit": "2026-12-01T11:43:53Z",
+                "open_issues": 37,
                 "owner": "lesscpy",
                 "repo": "lesscpy",
                 "stars": 144,
@@ -1379,7 +1379,7 @@
             "open_issues": 196,
             "owner": "less",
             "repo": "less.js",
-            "stars": 16999,
+            "stars": 17001,
             "topics": [
               "css",
               "language",
@@ -1393,7 +1393,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T01:49:38.328Z",
+    "last_updated": "2026-12-02T10:43:49.577Z",
     "original_repository_info": {
       "archived": false,
       "description": ":sunglasses: A curated list of awesome {Less}",
