@@ -15,11 +15,11 @@
             "id": 34526884,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T02:26:23Z",
-            "open_issues": 1166,
+            "last_commit": "2027-01-01T13:44:11Z",
+            "open_issues": 1316,
             "owner": "ant-design",
             "repo": "ant-design",
-            "stars": 100454,
+            "stars": 100865,
             "topics": [
               "ant-design",
               "antd",
@@ -140,7 +140,7 @@
                 "open_issues": 4,
                 "owner": "jonikorpi",
                 "repo": "Less-Framework",
-                "stars": 691,
+                "stars": 690,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:14:05.376Z"
@@ -326,7 +326,7 @@
                 "open_issues": 25,
                 "owner": "yeun",
                 "repo": "open-color",
-                "stars": 5584,
+                "stars": 5594,
                 "topics": [
                   "adobe-library",
                   "color",
@@ -463,7 +463,7 @@
                 "open_issues": 42,
                 "owner": "strues",
                 "repo": "retinajs",
-                "stars": 4370,
+                "stars": 4371,
                 "topics": [
                   "dpi",
                   "image",
@@ -489,7 +489,7 @@
                 "open_issues": 59,
                 "owner": "madebysource",
                 "repo": "lesshat",
-                "stars": 2162,
+                "stars": 2161,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:14:05.376Z"
@@ -510,7 +510,7 @@
                 "open_issues": 5,
                 "owner": "mdo",
                 "repo": "preboot",
-                "stars": 1655,
+                "stars": 1656,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:14:05.376Z"
@@ -747,7 +747,7 @@
                 "open_issues": 22,
                 "owner": "asual",
                 "repo": "lesscss-engine",
-                "stars": 219,
+                "stars": 218,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:14:05.376Z"
@@ -768,7 +768,7 @@
                 "open_issues": 30,
                 "owner": "marceloverdijk",
                 "repo": "lesscss-java",
-                "stars": 163,
+                "stars": 161,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:14:05.376Z"
@@ -907,12 +907,12 @@
               "repo_info": {
                 "archived": false,
                 "description": "Python LESS compiler",
-                "homepage": null,
+                "homepage": "https://pypi.org/project/lesscpy/",
                 "id": 3291035,
                 "language": "Less",
                 "license": "MIT",
-                "last_commit": "2026-12-01T11:43:53Z",
-                "open_issues": 37,
+                "last_commit": "2026-12-28T15:48:26Z",
+                "open_issues": 30,
                 "owner": "lesscpy",
                 "repo": "lesscpy",
                 "stars": 144,
@@ -1375,11 +1375,11 @@
             "id": 527644,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-16T17:51:41Z",
-            "open_issues": 196,
+            "last_commit": "2027-01-01T02:31:53Z",
+            "open_issues": 213,
             "owner": "less",
             "repo": "less.js",
-            "stars": 17001,
+            "stars": 16991,
             "topics": [
               "css",
               "language",
@@ -1393,7 +1393,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T10:43:49.577Z",
+    "last_updated": "2027-01-01T19:45:03.020Z",
     "original_repository_info": {
       "archived": false,
       "description": ":sunglasses: A curated list of awesome {Less}",
