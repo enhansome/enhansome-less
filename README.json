@@ -15,11 +15,11 @@
             "id": 34526884,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2027-01-01T13:44:11Z",
-            "open_issues": 1316,
+            "last_commit": "2027-01-02T02:12:05Z",
+            "open_issues": 1319,
             "owner": "ant-design",
             "repo": "ant-design",
-            "stars": 100865,
+            "stars": 100886,
             "topics": [
               "ant-design",
               "antd",
@@ -326,7 +326,7 @@
                 "open_issues": 25,
                 "owner": "yeun",
                 "repo": "open-color",
-                "stars": 5594,
+                "stars": 5595,
                 "topics": [
                   "adobe-library",
                   "color",
@@ -1375,7 +1375,7 @@
             "id": 527644,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2027-01-01T02:31:53Z",
+            "last_commit": "2027-01-02T05:45:28Z",
             "open_issues": 213,
             "owner": "less",
             "repo": "less.js",
@@ -1393,7 +1393,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2027-01-01T19:45:03.020Z",
+    "last_updated": "2027-01-02T18:14:28.145Z",
     "original_repository_info": {
       "archived": false,
       "description": ":sunglasses: A curated list of awesome {Less}",
